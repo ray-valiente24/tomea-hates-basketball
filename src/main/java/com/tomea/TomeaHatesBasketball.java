@@ -32,3 +32,5 @@ public class TomeaHatesBasketball implements ModInitializer {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 }
+
+// EOF
