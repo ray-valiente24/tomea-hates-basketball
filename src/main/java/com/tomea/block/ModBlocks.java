@@ -24,6 +24,12 @@ public class ModBlocks {
             BlockBehaviour.Properties.ofFullCopy(Blocks.SAND).sound(SoundType.FROGLIGHT)
     );
 
+    public static final Block BASKETBALL_NET = registerBlock(
+            "basketball_net",
+            properties -> new BasketballNetBlock(0.0f, properties),
+            BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)
+    );
+
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties properties) {
         ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, TomeaHatesBasketball.id(name));
         Block block = factory.apply(properties.setId(blockKey));

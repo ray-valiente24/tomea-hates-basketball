@@ -20,6 +20,7 @@ public class ModItemGroups {
 
                         // Blocks
                         entries.accept(ModBlocks.BASKETBALL);
+                        entries.accept(ModBlocks.BASKETBALL_NET);
                     })
                     .build()
     );

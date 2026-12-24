@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tomea-hates-basketball:block/basketball_net",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 15921906
+      }
+    ]
+  }
+}

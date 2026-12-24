@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "tomea-hates-basketball:block/basketball_net"
+      }
+    }
+  ]
+}
